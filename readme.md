@@ -22,7 +22,7 @@ Le dispositif est construit autour d'un système de vases communicants :
 
 - **Procédure de vidange :** Le système est purgé manuellement par renversement de l'appareil entre chaque cycle de mesure.
 
-![](C:\Users\cauve\OneDrive\Documents\DIY\Projets\05%20Boulot\F.LOW\Dessin\dessinF.LOW.png)
+![](https://github.com/arhturarhtur/F.LOW/blob/main/Dessin/dessinF.LOW.png)
 
 ---
 
@@ -42,7 +42,7 @@ Le microcontrôleur retenu est le **Seeed Studio XIAO ESP32-C3**.
 
 Le système utilise deux capteurs optiques infrarouges (type **FS-IR1902D**) à 3 fils.
 
-![](C:\Users\cauve\OneDrive\Documents\DIY\Projets\05%20Boulot\F.LOW\Capteur.jpg)
+![](https://github.com/arhturarhtur/F.LOW/blob/main/Capteur.jpg)
 
 - **Technologie :** Détection par réfraction du signal infrarouge dans un prisme.
 

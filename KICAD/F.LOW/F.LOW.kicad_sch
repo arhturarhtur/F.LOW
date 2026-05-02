@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "30370576-0c4b-4de9-89f0-e8eee9e4b6b5")
 	(paper "A4")
+	(title_block
+		(title "F.LOW electric shematic design")
+		(date "2026-05-02")
+		(rev "1")
+		(company "Myself")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
@@ -1697,284 +1703,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+3V3"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+BATT"
 			(power global)
 			(pin_numbers
@@ -2241,8 +1969,123 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-	(text "Mise en veille"
+	(text "Power sleep"
 		(exclude_from_sim no)
 		(at 165.608 22.86 0)
 		(effects
@@ -2252,9 +2095,9 @@
 		)
 		(uuid "293d2a75-2fd6-475e-8415-a3f8760ed204")
 	)
-	(text "Capteurs"
+	(text "Sensors"
 		(exclude_from_sim no)
-		(at 251.46 24.892 0)
+		(at 236.22 26.162 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2262,7 +2105,7 @@
 		)
 		(uuid "5ef5fa8b-bd0a-4fb8-9aa5-da2113599253")
 	)
-	(text "Microcontroleur"
+	(text "Board"
 		(exclude_from_sim no)
 		(at 68.58 61.468 0)
 		(effects
@@ -2272,7 +2115,7 @@
 		)
 		(uuid "b756945b-43c4-41a9-9b5b-6764e7225de4")
 	)
-	(text "Ecran OLED"
+	(text "OLED screen"
 		(exclude_from_sim no)
 		(at 184.658 113.284 0)
 		(effects
@@ -2282,7 +2125,7 @@
 		)
 		(uuid "e00861c6-f924-4ce8-96e0-5f9e0e2bafb6")
 	)
-	(text "Batterie"
+	(text "Battery"
 		(exclude_from_sim no)
 		(at 55.118 25.908 0)
 		(effects
@@ -2305,16 +2148,28 @@
 		(uuid "3e872a07-7148-4240-bd77-59d25b20a304")
 	)
 	(junction
-		(at 157.48 41.91)
+		(at 53.34 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "43b87f5c-19c1-434f-8174-99960d0dbc2b")
+		(uuid "4cc6c7e6-1dd9-421d-b617-9b970cc4da69")
 	)
 	(junction
-		(at 236.22 81.28)
+		(at 53.34 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "86dc4240-917e-4705-8864-82ab6b8043c3")
+		(uuid "68ccfae6-1a70-4e24-836d-1c44ce230e4a")
+	)
+	(junction
+		(at 179.07 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73c55cc9-f5c9-4bdc-97e9-a394a376afcc")
+	)
+	(junction
+		(at 176.53 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91c4f37b-028e-4c05-a9d5-71c41aaa82c0")
 	)
 	(junction
 		(at 218.44 52.07)
@@ -2323,10 +2178,22 @@
 		(uuid "a25fa18d-1827-4189-a033-f1764314f062")
 	)
 	(junction
+		(at 236.22 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c08ae5e1-c8bd-4467-9b4d-12f6b30b34ab")
+	)
+	(junction
 		(at 218.44 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c897e245-3ebb-4f52-90d1-80a294b71db4")
+	)
+	(junction
+		(at 157.48 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2c655b3-97ce-45bf-a6a3-c7b4e9cb58cc")
 	)
 	(no_connect
 		(at 73.66 73.66)
@@ -2386,6 +2253,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 49.53) (xy 236.22 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a0aba2-33b3-4cdb-84ea-00fc0f6fe06e")
+	)
+	(wire
+		(pts
 			(xy 50.8 36.83) (xy 53.34 36.83)
 		)
 		(stroke
@@ -2403,6 +2280,16 @@
 			(type default)
 		)
 		(uuid "0da460b2-c550-4aff-a7df-3832f2ff9f90")
+	)
+	(wire
+		(pts
+			(xy 147.32 41.91) (xy 157.48 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fd8e7d5-55d3-43db-b417-fc034b90b83c")
 	)
 	(wire
 		(pts
@@ -2433,6 +2320,16 @@
 			(type default)
 		)
 		(uuid "1e467456-3314-4ac1-9c33-90ee5bc423b5")
+	)
+	(wire
+		(pts
+			(xy 88.9 92.71) (xy 91.44 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ecfd8c4-608d-4e7c-b6c9-5e44e0fb8b52")
 	)
 	(wire
 		(pts
@@ -2526,7 +2423,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 81.28) (xy 236.22 81.28)
+			(xy 224.79 81.28) (xy 236.22 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2546,7 +2443,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 120.65) (xy 185.42 127)
+			(xy 185.42 116.84) (xy 185.42 127)
 		)
 		(stroke
 			(width 0)
@@ -2616,6 +2513,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 41.91) (xy 181.61 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48e3673-e0e3-4410-adb8-7726dc7cf914")
+	)
+	(wire
+		(pts
 			(xy 44.45 88.9) (xy 46.99 88.9)
 		)
 		(stroke
@@ -2666,6 +2573,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 41.91) (xy 179.07 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c66ee671-6b80-4b9c-9fb0-d6fc195dbe71")
+	)
+	(wire
+		(pts
 			(xy 236.22 46.99) (xy 236.22 49.53)
 		)
 		(stroke
@@ -2673,16 +2590,6 @@
 			(type default)
 		)
 		(uuid "cb1905d0-32d1-4913-b8b8-ce4c2549b825")
-	)
-	(wire
-		(pts
-			(xy 233.68 49.53) (xy 236.22 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbe96332-41b9-4f1b-8a12-a329c5252364")
 	)
 	(wire
 		(pts
@@ -2754,16 +2661,6 @@
 		)
 		(uuid "fdd2ec31-30f5-4939-8209-b1d379f0d6c2")
 	)
-	(wire
-		(pts
-			(xy 88.9 92.71) (xy 91.44 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffd2ecd2-53da-4889-ba67-c9e81f2a2f3b")
-	)
 	(label "Mofset"
 		(at 168.91 31.75 0)
 		(effects
@@ -2794,6 +2691,16 @@
 		)
 		(uuid "3710f080-fbd5-49c0-bd7b-e85c270d81c0")
 	)
+	(label "3V3 ESP"
+		(at 91.44 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4344c0e3-7694-43de-904c-6167612d272b")
+	)
 	(label "OLED SLC"
 		(at 162.56 134.62 0)
 		(effects
@@ -2804,8 +2711,8 @@
 		)
 		(uuid "4facacb7-164d-426d-a13e-0ffa4ec900e2")
 	)
-	(label "alim"
-		(at 176.53 41.91 0)
+	(label "sleep 3V3"
+		(at 181.61 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2824,8 +2731,8 @@
 		)
 		(uuid "90c7ad73-65c5-4833-aee0-85989cbc44d3")
 	)
-	(label "alim"
-		(at 185.42 120.65 270)
+	(label "sleep 3V3"
+		(at 185.42 116.84 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2844,8 +2751,18 @@
 		)
 		(uuid "ae2f367f-a82e-486b-9994-9275fd46a602")
 	)
-	(label "alim"
-		(at 228.6 81.28 0)
+	(label "3V3 ESP"
+		(at 147.32 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2bdd87d-0980-4ecc-832f-08644971943e")
+	)
+	(label "sleep 3V3"
+		(at 224.79 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2873,6 +2790,16 @@
 			(justify left bottom)
 		)
 		(uuid "c7d88bb6-2232-4da8-947f-bcb045cfeb59")
+	)
+	(label "3V3 ESP"
+		(at 226.06 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd28c7f1-4f48-4159-9340-985c8249c9de")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -2906,7 +2833,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 161.29 36.068 90)
 			(hide yes)
 			(show_name no)
@@ -2988,7 +2915,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
 			(at 219.4052 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3070,7 +2997,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm"
 			(at 254 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3241,7 +3168,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
 			(at 219.4052 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3368,85 +3295,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 157.48 41.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "30684a25-6918-4f9c-a106-6d4c204553d3")
-		(property "Reference" "#PWR010"
-			(at 161.29 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 153.67 41.9099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 157.48 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a0cab6b-0583-4ff0-a3b6-e8db23bf3d90")
-		)
-		(instances
-			(project "F.LOW"
-				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+BATT")
 		(at 50.8 34.29 90)
 		(unit 1)
@@ -3559,7 +3407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
 			(at 237.1852 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -3686,85 +3534,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 91.44 92.71 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5edd30f7-9104-41c5-8c1d-9e859444a1cc")
-		(property "Reference" "#PWR09"
-			(at 87.63 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 95.25 92.7099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 91.44 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4213b65f-6be9-4d3f-b92c-0e5ca6ba9d87")
-		)
-		(instances
-			(project "F.LOW"
-				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:-BATT")
 		(at 91.44 88.9 270)
 		(unit 1)
@@ -3844,6 +3613,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:-BATT")
+		(at 176.53 49.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f2a69a0-3f39-4c17-9a43-85983427605b")
+		(property "Reference" "#PWR09"
+			(at 176.53 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-BATT"
+			(at 176.53 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-BATT\""
+			(at 176.53 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93e80de5-3dfd-4bf1-9068-9db967bbc1c9")
+		)
+		(instances
+			(project "F.LOW"
+				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 53.34 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8234d4b8-eef8-4999-bf60-212a4f198a7f")
+		(property "Reference" "#FLG01"
+			(at 53.34 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 53.34 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 53.34 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61f24595-d988-419b-92f1-fa92902fe976")
+		)
+		(instances
+			(project "F.LOW"
+				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
 		(at 254 52.07 0)
 		(unit 1)
@@ -3877,7 +3802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm"
 			(at 254 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4165,8 +4090,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 233.68 49.53 90)
+		(lib_id "power:PWR_FLAG")
+		(at 53.34 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4175,9 +4100,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a0aa7b2a-150f-45a0-9e65-ed24d4100191")
-		(property "Reference" "#PWR016"
-			(at 237.49 49.53 0)
+		(uuid "9bd33772-2d2b-44b2-b832-f295c4f0c18a")
+		(property "Reference" "#FLG02"
+			(at 53.34 38.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4187,19 +4112,18 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 229.87 49.5299 90)
+		(property "Value" "PWR_FLAG"
+			(at 53.34 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 49.53 0)
+			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4210,7 +4134,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 49.53 0)
+			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,8 +4144,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 233.68 49.53 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4232,12 +4156,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3de9feb0-e2e8-422f-aa43-0f82df265126")
+			(uuid "52d88e66-2aeb-4550-9ff3-762427952c1c")
 		)
 		(instances
 			(project "F.LOW"
 				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
-					(reference "#PWR016")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -4277,7 +4201,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
 			(at 237.1852 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4359,7 +4283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "RF_Module:MCU_Seeed_ESP32C3"
 			(at 59.69 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +4425,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 58.42 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4794,6 +4718,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 179.07 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0f108be-6755-4f2c-b77b-397a725cff7d")
+		(property "Reference" "#FLG03"
+			(at 179.07 40.005 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 179.07 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 179.07 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95c69f10-62cf-426f-ab0b-65dac98b1cbc")
+		)
+		(instances
+			(project "F.LOW"
+				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:-BATT")
 		(at 69.85 71.12 0)
 		(unit 1)
@@ -4903,7 +4905,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 40.64 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -5024,6 +5026,88 @@
 			(project "F.LOW"
 				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 176.53 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f01c5964-fb29-4ce8-b010-ebf46bf59f07")
+		(property "Reference" "C5"
+			(at 180.34 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10μF"
+			(at 180.34 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm"
+			(at 177.4952 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 176.53 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48ac7c5c-eb41-4c3d-9ff0-74d6cce74ee5")
+		)
+		(pin "2"
+			(uuid "c6fbb255-4c59-44e4-9552-e6fb4b33bc42")
+		)
+		(instances
+			(project "F.LOW"
+				(path "/30370576-0c4b-4de9-89f0-e8eee9e4b6b5"
+					(reference "C5")
 					(unit 1)
 				)
 			)
