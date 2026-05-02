@@ -64,6 +64,8 @@ Le système optimise l'autonomie par une alimentation sélective :
   
   - Un condensateur de découplage de **100 nF** est installé au plus près de chaque capteur pour filtrer le bruit haute fréquence.
 
+![](https://github.com/arhturarhtur/F.LOW/blob/main/KICAD/F.LOW/F.LOW.png)
+
 ## 4. Logique Logicielle et États
 
 Le micrologiciel est structuré autour d'une machine à états finis pilotée par des interruptions matérielles (`attachInterrupt`) :
